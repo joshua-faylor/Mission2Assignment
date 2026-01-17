@@ -1,0 +1,14 @@
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/Mission2Assignment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/Mission2Assignment.AssemblyInfoInputs.cache
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/Mission2Assignment.AssemblyInfo.cs
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/Mission2Assignment.csproj.CoreCompileInputs.cache
+/Users/xenorex/RiderProjects/Mission2Assignment/bin/Debug/net10.0/Mission2Assignment
+/Users/xenorex/RiderProjects/Mission2Assignment/bin/Debug/net10.0/Mission2Assignment.deps.json
+/Users/xenorex/RiderProjects/Mission2Assignment/bin/Debug/net10.0/Mission2Assignment.runtimeconfig.json
+/Users/xenorex/RiderProjects/Mission2Assignment/bin/Debug/net10.0/Mission2Assignment.dll
+/Users/xenorex/RiderProjects/Mission2Assignment/bin/Debug/net10.0/Mission2Assignment.pdb
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/Mission2Assignment.dll
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/refint/Mission2Assignment.dll
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/Mission2Assignment.pdb
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/Mission2Assignment.genruntimeconfig.cache
+/Users/xenorex/RiderProjects/Mission2Assignment/obj/Debug/net10.0/ref/Mission2Assignment.dll
